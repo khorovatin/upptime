@@ -11,10 +11,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.84%",
     "time": 925,
-    "timeDay": 608,
-    "timeWeek": 440,
-    "timeMonth": 421,
-    "timeYear": 1044,
+    "timeDay": 289,
+    "timeWeek": 421,
+    "timeMonth": 417,
+    "timeYear": 1042,
     "dailyMinutesDown": {
       "2026-01-14": 24,
       "2026-01-26": 37,
@@ -38,9 +38,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 208,
-    "timeDay": 197,
-    "timeWeek": 180,
-    "timeMonth": 195,
+    "timeDay": 116,
+    "timeWeek": 172,
+    "timeMonth": 192,
     "timeYear": 208,
     "dailyMinutesDown": {}
   },
@@ -57,8 +57,8 @@
     "uptimeYear": "100.00%",
     "time": 217,
     "timeDay": 181,
-    "timeWeek": 192,
-    "timeMonth": 210,
+    "timeWeek": 190,
+    "timeMonth": 209,
     "timeYear": 217,
     "dailyMinutesDown": {}
   },
@@ -67,16 +67,16 @@
     "url": "https://alwayscare.ca",
     "icon": "https://icons.duckduckgo.com/ip3/alwayscare.ca.ico",
     "slug": "always-care-consulting",
-    "status": "down",
+    "status": "up",
     "uptime": "99.53%",
-    "uptimeDay": "99.98%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "99.23%",
-    "uptimeYear": "97.45%",
+    "uptimeDay": "89.50%",
+    "uptimeWeek": "98.50%",
+    "uptimeMonth": "98.88%",
+    "uptimeYear": "97.42%",
     "time": 476,
-    "timeDay": 170,
-    "timeWeek": 358,
-    "timeMonth": 383,
+    "timeDay": 512,
+    "timeWeek": 377,
+    "timeMonth": 387,
     "timeYear": 436,
     "dailyMinutesDown": {
       "2026-06-21": 244,
@@ -134,7 +134,8 @@
       "2026-11-08": 208,
       "2026-11-26": 262,
       "2026-11-25": 76,
-      "2026-12-20": 0
+      "2026-12-21": 106,
+      "2026-12-20": 45
     }
   }
 ]
